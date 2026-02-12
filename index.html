@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q&A System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Question Answering System (Seq2Seq)</h1>
+
+    <form method="POST">
+        <input type="text" name="question" placeholder="Enter your question..." required>
+        <button type="submit">Get Answer</button>
+    </form>
+
+    {% if answer %}
+    <div class="answer-box">
+        <h3>Answer:</h3>
+        <p>{{ answer }}</p>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
