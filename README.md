@@ -52,7 +52,8 @@ Unlike generative chatbots, this model ensures accurate and consistent responses
 ## ▶️ Installation & Run
 
 ### 1. Clone Repository
-git clone https://github.com/yourusername/NLP-Chatbot-Question-Answering-System.git
+git clone https://github.com/sharmila1369/NLP-Chatbot-Question-Answering-System.git
+
 
 cd NLP-Chatbot-Question-Answering-System
 
